@@ -24,7 +24,8 @@ UML DIAGRAMS
 
 # USE CASE DIAGRAM
 
-![Uploading Screenshot 2026-11-29 184312.png…]()
+<img width="926" height="756" alt="Screenshot 2026-11-29 184312" src="https://github.com/user-attachments/assets/ef1e9cd1-39d5-4887-9ec0-d39430b91eb2" />
+
 
 
 A use case diagram is a graphical depiction of a user's possible interactions with a system. The use cases are represented by either circles or ellipses. The actors are often shown as stick figures.
@@ -50,7 +51,8 @@ Specifying the context and requirements of a system
 
 # CLASS DIAGRAM
 
-![Uploading Screenshot 2026-11-29 184341.png…]()
+<img width="928" height="656" alt="Screenshot 2026-11-29 184341" src="https://github.com/user-attachments/assets/d1b78ea1-729c-41c4-855f-a5a34a7ea064" />
+
 
 
 The Unified Modeling Language (UML) can help you model systems in various ways. One of the more popular types in UML is the class diagram. Popular
